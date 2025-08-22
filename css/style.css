@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+     background-color: #000000;
+}
+
+.nome {
+    color: #047732;
+    background-color: #65bd88;
+    padding: 10px;
+    font-size: 50px;
+    margin-block: 30px;
+    text-align: center;
+
+}
+
+.nomee {
+    color: #1a00aa;
+    background-color: #77b3e7;
+    padding: 10px;
+}
+
+.nomeee {
+    color: #000000;
+    background-color: #eed82e;
+    padding: 10px;
+}
+
+.nomeeee {
+    color: #f8ec4b;
+    background-color: #fe0000;
+    padding: 10px;
+}
